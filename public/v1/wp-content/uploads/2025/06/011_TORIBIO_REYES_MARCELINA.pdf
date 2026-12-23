@@ -1,0 +1,54 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Length 424 >>
+stream
+BT
+/F1 24 Tf
+1 0 0 1 72 700 Tm
+(DOCUMENTO DE PRUEBA) Tj
+/F1 24 Tf
+1 0 0 1 72 662 Tm
+(SIN VALIDEZ) Tj
+/F1 12 Tf
+1 0 0 1 72 624 Tm
+() Tj
+/F1 12 Tf
+1 0 0 1 72 598 Tm
+(Este archivo solo sirve para comprobar que el codigo QR) Tj
+/F1 12 Tf
+1 0 0 1 72 572 Tm
+(abre esta ruta y que el servidor entrega el PDF.) Tj
+/F1 12 Tf
+1 0 0 1 72 546 Tm
+() Tj
+/F1 12 Tf
+1 0 0 1 72 520 Tm
+(No corresponde a ninguna persona ni institucion.) Tj
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000316 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+791
+%%EOF
